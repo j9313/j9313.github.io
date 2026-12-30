@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tesla authorisation code</title>
+  <style>
+    body { font-family: -apple-system, system-ui, sans-serif; margin: 2rem; }
+    #code { font-size: 2rem; word-break: break-all; user-select: all; padding: 1rem; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h1>Tesla authorisation code</h1>
+  <p id="code"></p>
+  <script>
+    var code = new URLSearchParams(window.location.search).get("code");
+    document.getElementById("code").textContent = code || "No code in the URL.";
+  </script>
+</body>
+</html>
